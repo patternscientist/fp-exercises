@@ -255,7 +255,6 @@ rangeTest :: Bool
 rangeTest = range 4 9 == [4..9]
 
 -- Problem 23: return a given number of random elements from a list
--- NOTE: this one should've been easy, and would be in any language less autistic than this one; monads = aids
 rndSelect :: Int -> [a] -> IO [a]
 rndSelect n xs = do
    gen <- System.Random.newStdGen
